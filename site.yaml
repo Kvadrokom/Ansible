@@ -1,6 +1,6 @@
 ---
 - name: Deploy Zabbix 6 using role
-  hosts: monitor
+  hosts: monitor_host
   become: true
   roles:
     - zabbix_6
