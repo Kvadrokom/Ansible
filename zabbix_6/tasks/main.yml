@@ -9,6 +9,7 @@
     name:
       - ca-certificates
       - python3-psycopg2
+      - acl
     state: present
   when: ("ca-certificates" not in pkg_facts.ansible_facts.packages or
          "python3-psycopg2" not in pkg_facts.ansible_facts.packages)
